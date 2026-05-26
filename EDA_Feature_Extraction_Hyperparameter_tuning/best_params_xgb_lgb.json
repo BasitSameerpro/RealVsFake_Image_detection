@@ -1,0 +1,16 @@
+{
+    "xgb": {
+        "n_estimators": 458,
+        "max_depth": 6,
+        "learning_rate": 0.0405585815047358,
+        "subsample": 0.7056281465849481,
+        "colsample_bytree": 0.695078795064439
+    },
+    "lgb": {
+        "n_estimators": 365,
+        "num_leaves": 50,
+        "learning_rate": 0.05864129169696527,
+        "subsample": 0.8186841117373118,
+        "colsample_bytree": 0.6739417822102108
+    }
+}
